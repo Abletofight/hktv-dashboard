@@ -1532,6 +1532,8 @@ strong { font-weight: 700; }
 .footer-nav a, .footer-contact a { color: rgba(255, 255, 255, .64); text-decoration: none; transition: color .15s ease; }
 .footer-nav a:hover, .footer-contact a:hover { color: var(--jade-mint); }
 .footer-wa { display: inline-flex; align-items: center; gap: 7px; color: var(--jade-mint) !important; font-weight: 700; }
+.footer-dynamic { margin: 0; font-size: 13px; line-height: 1.7; color: rgba(255, 255, 255, .64); }
+.footer-dynamic a { color: var(--jade-mint); text-decoration: underline; text-underline-offset: 3px; }
 .footer-bottom { padding-top: 20px; display: flex; flex-direction: column; gap: 8px; }
 .footer-legal { font-size: 12px; line-height: 1.7; color: rgba(255, 255, 255, .42); }
 .footer-copy { font-size: 12px; color: rgba(255, 255, 255, .5); }

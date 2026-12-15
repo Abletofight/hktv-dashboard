@@ -1,6 +1,6 @@
 /* ==========================================================================
    HKTV 多店智控看板 · 香港官方落地頁互動腳本
-   零依賴原生 JS：讀取 site-config.js → 驅動 WhatsApp 跳轉／提示框、Carousell
+   零依賴原生 JS：讀取 site-config.js → 驅動 WhatsApp 跳轉／提示框、官方 Threads／YouTube
    連結、試用按鈕、功能分頁、FAQ、捲動進場與示範動畫。
    ========================================================================== */
 (function () {
@@ -12,7 +12,8 @@
   var DEFAULTS = {
     whatsappNumber: '85200000000',
     whatsappPrefillText: '你好，我想申請「HKTV 多店智控看板」3日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。',
-    carousellUrl: 'https://www.carousell.com.hk',
+    threadsUrl: 'https://www.threads.com/@able_to_fight',
+    youtubeUrl: '#demo',
     trialDownloadUrl: '#whatsapp-trial',
     siteUrl: 'https://abletofight.github.io/hktv-dashboard/',
     contactEmail: 'support@example.com',
@@ -153,11 +154,25 @@
     });
   });
 
-  /* ---------- 5. Carousell 連結 ---------- */
-  var carousellLinks = document.querySelectorAll('[data-carousell]');
-  if (/^https?:\/\//i.test(cfg.carousellUrl)) {
-    Array.prototype.forEach.call(carousellLinks, function (link) {
-      link.setAttribute('href', cfg.carousellUrl);
+  /* ---------- 5. 官方 Threads 與 YouTube 連結 ---------- */
+  var threadsLinks = document.querySelectorAll('[data-threads]');
+  if (/^https?:\/\//i.test(cfg.threadsUrl)) {
+    Array.prototype.forEach.call(threadsLinks, function (link) {
+      link.setAttribute('href', cfg.threadsUrl);
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    });
+  }
+  var youtubeLinks = document.querySelectorAll('[data-youtube]');
+  if (/^https?:\/\//i.test(cfg.youtubeUrl)) {
+    Array.prototype.forEach.call(youtubeLinks, function (link) {
+      link.setAttribute('href', cfg.youtubeUrl);
+      link.setAttribute('target', '_blank');
+      link.setAttribute('rel', 'noopener noreferrer');
+    });
+  } else if (cfg.youtubeUrl.charAt(0) === '#') {
+    Array.prototype.forEach.call(youtubeLinks, function (link) {
+      link.setAttribute('href', cfg.youtubeUrl);
     });
   }
 
