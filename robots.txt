@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abletofight.github.io/hktv-dashboard/sitemap.xml

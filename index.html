@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HKTVmall 多舖管理軟件｜共用現貨秒級扣減・自動算淨利｜HKTV 多店智控看板</title>
+  <meta name="description" content="專為香港 HKTVmall 多舖商戶而設的 Windows 本地管理軟件：多舖共用現貨 0.6 秒自動扣減防超賣、跨店合併庫存核查買家鎖單、跨零點運單真值分離、30 列訂單自動計佣算實收淨利。100% 本地獨立運行零雲端關聯，HK$298/月起，7 日免費實機試用，WhatsApp 發送機器碼即簽發。">
+  <meta name="keywords" content="HKTVmall 多店管理, HKTVmall 多舖管理軟件, HKTVmall 多店智控看板, 共用現貨同步, 防超賣, 跨店合併庫存, 跨零點運單, 香港網店管理軟件, Windows 本地運行, 網店實收淨利">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#081120">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://abletofight.github.io/hktv-dashboard/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Open Graph / 社交分享預覽 -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_HK">
+  <meta property="og:site_name" content="HKTV 多店智控看板">
+  <meta property="og:title" content="HKTVmall 多舖營運一屏統管｜共用現貨 0.6 秒自動扣減・防超賣罰單">
+  <meta property="og:description" content="100% 本地 Windows 電腦獨立運行，零雲端共用 IP 關聯風險，進貨底價與客單留存本機硬碟。HK$298/月起，7 日免費實機試用。">
+  <meta property="og:url" content="https://abletofight.github.io/hktv-dashboard/">
+  <meta property="og:image" content="https://abletofight.github.io/hktv-dashboard/assets/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="HKTV 多店智控看板 — 香港本地 Windows 多舖營運管理軟件">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HKTVmall 多舖營運一屏統管｜HKTV 多店智控看板">
+  <meta name="twitter:description" content="共用現貨 0.6 秒自動扣減防超賣、30 列訂單自動計佣算實收淨利。100% 本地運行，HK$298/月起，7 日免費實機試用。">
+  <meta name="twitter:image" content="https://abletofight.github.io/hktv-dashboard/assets/og-cover.png">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js"></script>
+  <script src="app.js" defer></script>
+
+  <!-- SEO 結構化資料：SoftwareApplication（價格與功能） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://abletofight.github.io/hktv-dashboard/#software",
+    "name": "HKTV 多店智控看板",
+    "alternateName": ["HKTV 多店管理軟件", "HKTVmall 多舖管理工具"],
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "網店庫存及訂單管理軟件",
+    "operatingSystem": "Windows 10 / Windows 11 (64-bit)",
+    "softwareVersion": "1.1.0",
+    "inLanguage": "zh-HK",
+    "url": "https://abletofight.github.io/hktv-dashboard/",
+    "image": "https://abletofight.github.io/hktv-dashboard/assets/og-cover.png",
+    "description": "專為香港 HKTVmall 多舖商戶而設的 Windows 本地管理軟件：多舖共用現貨 0.6 秒自動扣減防超賣、跨店合併庫存核查買家結賬鎖單（inProcessQty）、跨零點運單真值分離、30 列訂單自動計佣算實收淨利。100% 本地獨立運行，數據留存本機硬碟。",
+    "featureList": [
+      "多舖共用現貨秒級同步：按 -A / -B / -C 分舖後綴自動識別母碼，0.6 秒同步扣減，斷網或重啟自動回溯補扣 48 小時訂單",
+      "跨店合併庫存智能核對：自動只讀核查買家結賬鎖單數 inProcessQty，分清真庫存異常與付款鎖單中",
+      "跨零點運單真值分離與催辦提醒：區分昨日滯留待發運單與今日新增訂單，支援超時入倉預警",
+      "30 列訂單自動計扣佣實收淨利：扣減平台佣金、匯率、頭程、香港倉租與運費，每單真實毛利一目了然",
+      "100% 本地 Windows 獨立運行：零雲端共用 IP 關聯風險，進貨底價與客單留存本機硬碟",
+      "無黑框後台終端與到期優雅只讀保護：期滿絕不鎖死歷史賬表"
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "7 日全功能實機試用",
+        "description": "支援 ≤ 3 間分舖，WhatsApp 發送電腦機器碼即刻簽發專屬試用卡，免綁信用卡、無需預先付款。",
+        "price": "0",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#whatsapp-trial"
+      },
+      {
+        "@type": "Offer",
+        "name": "基礎版 月費（支援 ≤ 3 間分舖）",
+        "description": "單機授權，支援最多 3 間 HKTVmall 分舖，四大核心功能全開。",
+        "price": "298",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "基礎版 年費（支援 ≤ 3 間分舖）",
+        "description": "平均每月 HK$223，支援最多 3 間分舖，每年免費人工換機重簽 2 次。",
+        "price": "2680",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "基礎版 單機買斷（支援 ≤ 3 間分舖）",
+        "description": "一次過付款永久授權，支援最多 3 間分舖，每年免費人工換機重簽 2 次。",
+        "price": "4980",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "專業版 月費（支援 ≤ 10 間分舖）",
+        "description": "單機授權，支援最多 10 間 HKTVmall 分舖，四大核心功能全開。",
+        "price": "498",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "專業版 年費（支援 ≤ 10 間分舖）",
+        "description": "平均每月 HK$382，支援最多 10 間分舖，每年免費人工換機重簽 2 次。",
+        "price": "4580",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "專業版 單機買斷（支援 ≤ 10 間分舖）",
+        "description": "一次過付款永久授權，支援最多 10 間分舖，每年免費人工換機重簽 2 次。",
+        "price": "8800",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      },
+      {
+        "@type": "Offer",
+        "name": "企業版（> 10 間分舖 / 不限店數）",
+        "description": "WhatsApp 專人度身報價，支援 10 間以上或不限分舖數量。",
+        "priceCurrency": "HKD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://abletofight.github.io/hktv-dashboard/#pricing"
+      }
+    ],
+    "publisher": {
+      "@type": "Organization",
+      "name": "HKTV 多店智控看板",
+      "url": "https://abletofight.github.io/hktv-dashboard/"
+    }
+  }
+  </script>
+
+  <!-- SEO 結構化資料：FAQPage（常見問題摺疊卡） -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "7 日免費試用要收費或綁定信用卡嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "完全免費，亦無需綁定信用卡或預先付款。試用版已開放全部功能，支援最多 3 間 HKTVmall 分舖。你只需在軟件內複製本機機器碼，透過 WhatsApp 傳送給我們，專人即時簽發專屬 7 日試用卡，匯入即可開始實測。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "試用期滿或授權到期後，我的訂單與帳表會被鎖死嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不會。授權到期後軟件會自動轉為「優雅只讀」模式：你仍然可以查閱所有歷史訂單、成本、庫存與淨利報表，資料完整保留在本機硬碟，不會被刪除或鎖死。續費開通正式授權後即可恢復自動同步與寫入功能。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "支援哪些付款方式？可以先試用再付款嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "支援 AlipayHK / 支付寶、WeChat Pay HK / 微信支付（支援綁定香港 Visa / Mastercard 信用卡即時按匯率結算）。所有客戶均可先免費試用 7 日，於自家電腦實測穩定滿意後，再付款開通正式授權。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "換電腦或重裝 Windows 後怎麼辦？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "年費及單機買斷客戶每年可享 2 次免費人工換機重簽服務。只需透過 WhatsApp 聯絡我們，提供新電腦的機器碼，專人會為你重新簽發授權，原有帳表資料可一併備份移轉。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "我的店舖資料、進貨底價與客單數據會上傳雲端嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不會。看板 100% 在你自己的 Windows 電腦本機運行，經本地寬頻直接連接平台，所有訂單、成本、庫存與報表只儲存在本機硬碟，不會上傳到任何第三方雲端伺服器，亦不存在多商戶共用伺服器 IP 的關聯風險。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "最多可以支援幾多間 HKTVmall 分舖？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "基礎版支援最多 3 間分舖，專業版支援最多 10 間分舖，企業版則支援 10 間以上或不限店數（由專人度身報價）。7 日免費試用已支援最多 3 間分舖，足夠實測多舖共用現貨同步效果。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "什麼是 -A / -B / -C 分舖後綴？共用現貨如何避免超賣？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "系統會按分舖後綴（例如 SKU-1042-A、SKU-1042-B、SKU-1042-C）自動識別同一母碼商品。任何一間分舖出單，看板會在約 0.6 秒內按最小可用庫存同步扣減其餘分舖的對應庫存；即使中途斷網或電腦重啟，恢復後亦會自動回溯補扣 48 小時內的訂單，減少超賣缺貨罰款。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "安裝複雜嗎？需要額外購買伺服器或電腦嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不需要。看板是 Windows 10 / 11（64-bit）桌面軟件，採用免安裝綠色版設計，雙擊即可運行，內置首裝向導與無黑框後台終端，不需另購伺服器、不需開啟指令視窗，也不需具備 IT 背景，一般店主 10 分鐘內即可完成首次設定。"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳去主要內容</a>
+
+  <!-- SVG 圖示精靈（全站內嵌，零外部依賴） -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="ic-wa" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </symbol>
+      <symbol id="ic-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5L19.5 7"/></symbol>
+      <symbol id="ic-cross" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="ic-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></symbol>
+      <symbol id="ic-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a1 1 0 001.53.85l10.2-6.5a1 1 0 000-1.7L9.53 4.65A1 1 0 008 5.5z"/></symbol>
+      <symbol id="ic-sync" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 00-14.6-3.9M4 4v4h4M4 13a8 8 0 0014.6 3.9M20 20v-4h-4"/></symbol>
+      <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 16l4.5 4.5"/></symbol>
+      <symbol id="ic-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+      <symbol id="ic-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20h16M7 16V9M12 16V5M17 16v-4"/></symbol>
+      <symbol id="ic-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3l7.5 3v6c0 4.4-3 7.7-7.5 9-4.5-1.3-7.5-4.6-7.5-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.8 12.2l2.2 2.2 4.2-4.4"/></symbol>
+      <symbol id="ic-monitor" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 20.5h7M12 17v3.5"/></symbol>
+      <symbol id="ic-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></symbol>
+      <symbol id="ic-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/></symbol>
+      <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v9a2 2 0 002 2h2"/></symbol>
+      <symbol id="ic-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7.5V12l3 2"/></symbol>
+      <symbol id="ic-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4l9 16H3z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 10v4.5M12 17.4v.2"/></symbol>
+    </defs>
+  </svg>
+
+  <div class="topbar" role="note">
+    <div class="container topbar-inner">
+      <span class="topbar-dot" aria-hidden="true"></span>
+      <span>香港本地商戶限定：7 日全功能實機試用 <strong>HK$0</strong>・免綁信用卡・WhatsApp 發送機器碼即簽發</span>
+      <a class="topbar-link" href="#whatsapp-trial">了解試用流程 <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="HKTV 多店智控看板 首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36"><rect width="64" height="64" rx="15" fill="#0B1B33"/><rect x="13" y="14" width="16" height="16" rx="4" fill="#34D399"/><rect x="35" y="14" width="16" height="16" rx="4" fill="#E8F1FB" opacity=".9"/><rect x="13" y="36" width="16" height="14" rx="4" fill="#E8F1FB" opacity=".55"/><path d="M36 46.5l4.6 4.6L50.5 41" fill="none" stroke="#34D399" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>HKTV 多店智控看板</strong>
+          <small>香港商戶專用・本地桌面版</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#features">核心功能</a>
+        <a href="#demo">實機示範</a>
+        <a href="#pricing">方案收費</a>
+        <a href="#faq">常見問題</a>
+      </nav>
+
+      <a class="btn btn-wa btn-sm header-cta" href="#whatsapp-trial" data-whatsapp>
+        <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+        <span>WhatsApp 免費試用</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-dark"><span class="pulse-dot" aria-hidden="true"></span>專為香港 HKTVmall 多舖商戶而設・Windows 本地桌面軟件</p>
+          <h1><span class="h1-line">HKTVmall 多舖營運</span><span class="h1-line hl">一屏統管</span></h1>
+          <p class="hero-sub"><strong>共用現貨 0.6 秒自動扣減，防超賣罰單。</strong>唔使再開 8 個瀏覽器逐間舖切換，一舖出單、其餘分舖即時跟住扣。</p>
+          <p class="hero-desc">100% 本地 Windows 電腦獨立運行・零雲端共用 IP 關聯風險・進貨底價與客單留存本機硬碟。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-wa btn-lg" href="#whatsapp-trial" data-whatsapp>
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span>WhatsApp 免費領取 7 日試用</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#demo">
+              <svg class="icon" aria-hidden="true"><use href="#ic-play"/></svg>
+              <span>睇 68 秒實機示範</span>
+            </a>
+          </div>
+
+          <ul class="hero-trust">
+            <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>HK$298/月起・年費平均 HK$223/月</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>免綁卡・免預先付款</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>期滿優雅只讀・絕不鎖死賬表</li>
+          </ul>
+        </div>
+
+        <!-- 純 CSS/SVG 實機看板高精度還原（示範數據，店舖及資料已脫敏） -->
+        <div class="hero-visual" aria-label="HKTV 多店智控看板介面預覽，示範數據">
+          <div class="app-window">
+            <div class="app-titlebar">
+              <div class="app-title-left">
+                <span class="app-logo" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" width="20" height="20"><rect width="64" height="64" rx="15" fill="#0B1B33"/><rect x="13" y="14" width="16" height="16" rx="4" fill="#34D399"/><rect x="35" y="14" width="16" height="16" rx="4" fill="#E8F1FB" opacity=".9"/><rect x="13" y="36" width="16" height="14" rx="4" fill="#E8F1FB" opacity=".55"/></svg>
+                </span>
+                <strong>HKTV 多店智控看板</strong>
+                <span class="app-local-pill">本機桌面版</span>
+              </div>
+              <span class="app-safe-pill"><svg class="icon" aria-hidden="true"><use href="#ic-lock"/></svg>數據不上雲</span>
+            </div>
+
+            <div class="app-tabs" role="presentation">
+              <span class="app-tab is-active">總覽</span>
+              <span class="app-tab">訂單總表 30 列</span>
+              <span class="app-tab">合併庫存</span>
+              <span class="app-tab">運單真值</span>
+              <span class="app-tab app-tab-hide-sm">倉存同步</span>
+            </div>
+
+            <div class="app-body">
+              <div class="app-kpis">
+                <div class="kpi">
+                  <span class="kpi-label">今日訂單</span>
+                  <strong class="kpi-value">128<small> 單</small></strong>
+                  <span class="kpi-note kpi-up">示範數據</span>
+                </div>
+                <div class="kpi">
+                  <span class="kpi-label">待發運單</span>
+                  <strong class="kpi-value">36<small> 單</small></strong>
+                  <span class="kpi-note">昨日滯留 3 單</span>
+                </div>
+                <div class="kpi">
+                  <span class="kpi-label">共用現貨同步</span>
+                  <strong class="kpi-value">0.6<small> 秒</small></strong>
+                  <span class="kpi-note kpi-up">4 間分舖對齊</span>
+                </div>
+                <div class="kpi">
+                  <span class="kpi-label">今日實收淨利</span>
+                  <strong class="kpi-value">HK$18,420</strong>
+                  <span class="kpi-note kpi-up">已扣佣金成本</span>
+                </div>
+              </div>
+
+              <div class="app-panels">
+                <div class="app-panel app-panel-main">
+                  <div class="panel-head">
+                    <div>
+                      <strong>多舖共用現貨</strong>
+                      <span class="panel-sub">母碼 SKU-1042・分舖後綴自動歸併</span>
+                    </div>
+                    <span class="chip chip-green" id="demo-sync-status">已同步 0.6 秒</span>
+                  </div>
+
+                  <div class="sync-order-row">
+                    <span class="order-pill" id="demo-order-pill"><span class="order-dot" aria-hidden="true"></span>1 店新單 ×2</span>
+                    <span class="order-route">單品強一致快捷路徑 <svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg> 全分舖同步扣減</span>
+                  </div>
+
+                  <ul class="stock-list" id="demo-stock-list">
+                    <li class="stock-row is-origin" data-stock-row="0">
+                      <span class="stock-store"><span class="store-badge store-badge-1">1</span>示範店 1 <em>SKU-1042-A</em></span>
+                      <span class="stock-delta" data-stock-delta="0">-2</span>
+                      <span class="stock-num" data-stock-num>8</span>
+                    </li>
+                    <li class="stock-row" data-stock-row="1">
+                      <span class="stock-store"><span class="store-badge store-badge-2">2</span>示範店 2 <em>SKU-1042-B</em></span>
+                      <span class="stock-delta" data-stock-delta="1" hidden>-2</span>
+                      <span class="stock-num" data-stock-num>8</span>
+                    </li>
+                    <li class="stock-row" data-stock-row="2">
+                      <span class="stock-store"><span class="store-badge store-badge-3">3</span>示範店 3 <em>SKU-1042-C</em></span>
+                      <span class="stock-delta" data-stock-delta="2" hidden>-2</span>
+                      <span class="stock-num" data-stock-num>8</span>
+                    </li>
+                    <li class="stock-row" data-stock-row="3">
+                      <span class="stock-store"><span class="store-badge store-badge-4">4</span>示範店 4 <em>SKU-1042-D</em></span>
+                      <span class="stock-delta" data-stock-delta="3" hidden>-2</span>
+                      <span class="stock-num" data-stock-num>8</span>
+                    </li>
+                  </ul>
+
+                  <div class="panel-foot">
+                    <span class="dot-ok" aria-hidden="true"></span>同步耗時 0.6 秒・覆蓋 4 間分舖・按最小可用庫存 8 件對齊・斷網 48 小時自動補扣
+                  </div>
+                </div>
+
+                <div class="app-panel app-panel-side">
+                  <div class="panel-head">
+                    <div>
+                      <strong>跨零點運單</strong>
+                      <span class="panel-sub">昨日滯留與今日新增真值分離</span>
+                    </div>
+                  </div>
+                  <div class="waybill-mini">
+                    <div class="waybill-block waybill-stale">
+                      <span class="waybill-label">昨日滯留・待跟進</span>
+                      <strong>3 <small>單</small></strong>
+                      <span class="chip chip-amber">1 單超時入倉預警</span>
+                    </div>
+                    <div class="waybill-block waybill-today">
+                      <span class="waybill-label">今日新增・待發貨</span>
+                      <strong>12 <small>單</small></strong>
+                      <span class="chip chip-green">不漏單・不重複</span>
+                    </div>
+                  </div>
+                  <div class="profit-mini">
+                    <div class="profit-mini-head"><span>30 列訂單總表</span><em>淨利已扣佣</em></div>
+                    <div class="profit-mini-row"><span>示範店 1・SKU-1042-A</span><strong>+HK$48.60</strong></div>
+                    <div class="profit-mini-row"><span>示範店 2・SKU-2081-B</span><strong>+HK$72.15</strong></div>
+                    <div class="profit-mini-row"><span>示範店 4・SKU-3190-D</span><strong>+HK$91.05</strong></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-statusbar">
+                <span><span class="dot-ok" aria-hidden="true"></span>本機硬碟儲存・數據不上雲</span>
+                <span>離線授權有效</span>
+                <span>到期優雅只讀</span>
+              </div>
+            </div>
+          </div>
+          <p class="visual-caption">介面示意：示範店舖、SKU、運單與金額均為虛構示範數據</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 數據帶 ============ -->
+    <section class="metrics-band" aria-label="核心數據">
+      <div class="container metrics-grid">
+        <div class="metric">
+          <strong>0.6<small> 秒</small></strong>
+          <span>跨舖共用現貨同步扣減</span>
+        </div>
+        <div class="metric">
+          <strong>48<small> 小時</small></strong>
+          <span>斷網或重啟自動回溯補扣</span>
+        </div>
+        <div class="metric">
+          <strong>30<small> 列</small></strong>
+          <span>訂單自動計佣算實收淨利</span>
+        </div>
+        <div class="metric">
+          <strong>0<small> 上雲</small></strong>
+          <span>本地獨立寬頻・零共用 IP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 四大核心功能 ============ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">四大核心功能</p>
+          <h2>一間舖出單，其餘分舖即時跟住扣；<br class="br-desk">每張單賺幾多，一清二楚。</h2>
+          <p class="lead">由共用現貨、合併庫存核對、跨零點運單到 30 列淨利報表，全部喺同一個本地桌面看板完成。</p>
+        </div>
+
+        <div class="feature-tabs" role="tablist" aria-label="核心功能分頁" data-reveal>
+          <button class="ftab is-active" type="button" role="tab" id="ftab-1" aria-selected="true" aria-controls="fpanel-1">
+            <span class="ftab-no">01</span>
+            <span class="ftab-text"><strong>多舖共用現貨</strong><small>秒級同步防超賣</small></span>
+          </button>
+          <button class="ftab" type="button" role="tab" id="ftab-2" aria-selected="false" aria-controls="fpanel-2" tabindex="-1">
+            <span class="ftab-no">02</span>
+            <span class="ftab-text"><strong>合併庫存核對</strong><small>識破鎖單假差值</small></span>
+          </button>
+          <button class="ftab" type="button" role="tab" id="ftab-3" aria-selected="false" aria-controls="fpanel-3" tabindex="-1">
+            <span class="ftab-no">03</span>
+            <span class="ftab-text"><strong>跨零點運單</strong><small>真值分離・催辦提醒</small></span>
+          </button>
+          <button class="ftab" type="button" role="tab" id="ftab-4" aria-selected="false" aria-controls="fpanel-4" tabindex="-1">
+            <span class="ftab-no">04</span>
+            <span class="ftab-text"><strong>30 列淨利核算</strong><small>自動計佣實收毛利</small></span>
+          </button>
+        </div>
+
+        <!-- 功能 1 -->
+        <article class="feature-panel is-active" id="fpanel-1" role="tabpanel" aria-labelledby="ftab-1" data-reveal>
+          <div class="feature-copy">
+            <span class="feature-chip chip-green"><svg class="icon" aria-hidden="true"><use href="#ic-sync"/></svg>核心功能 01</span>
+            <h3>多舖共用現貨・秒級同步</h3>
+            <p>同一批現貨放喺幾間分舖賣，最怕一邊賣出、另一邊仲顯示有貨。看板按分舖後綴（<code>-A / -B / -C</code>）自動識別同一母碼，任何一間分舖出單，即刻按最小可用庫存同步扣減其餘分舖。</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>自動歸併分舖後綴母碼，唔使逐間舖手動改庫存</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>約 0.6 秒全線對齊，告別超賣缺貨罰款</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>斷網或電腦重啟後，自動回溯補扣 48 小時內訂單</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>配備 7 天安全庫存補貨提醒，臨近缺貨提早補貨</li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mock">
+              <div class="mock-bar">
+                <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mock-title">倉存同步・多舖共用現貨</span>
+                <span class="mock-tag">示範數據</span>
+              </div>
+              <div class="mock-body">
+                <div class="mock-kv"><span>母碼</span><strong>SKU-1042</strong><span class="chip chip-green">共用現貨・取最小可用</span></div>
+                <div class="share-grid">
+                  <div class="share-card is-fired">
+                    <span class="share-store"><span class="store-badge store-badge-1">1</span>示範店 1 <em>-A</em></span>
+                    <span class="share-event">新單 ×2・已扣減</span>
+                    <div class="share-nums"><s>10</s><svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg><strong>8</strong></div>
+                  </div>
+                  <div class="share-card">
+                    <span class="share-store"><span class="store-badge store-badge-2">2</span>示範店 2 <em>-B</em></span>
+                    <span class="share-event">自動跟隨扣減</span>
+                    <div class="share-nums"><s>10</s><svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg><strong>8</strong></div>
+                  </div>
+                  <div class="share-card">
+                    <span class="share-store"><span class="store-badge store-badge-3">3</span>示範店 3 <em>-C</em></span>
+                    <span class="share-event">自動跟隨扣減</span>
+                    <div class="share-nums"><s>10</s><svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg><strong>8</strong></div>
+                  </div>
+                  <div class="share-card">
+                    <span class="share-store"><span class="store-badge store-badge-4">4</span>示範店 4 <em>-D</em></span>
+                    <span class="share-event">自動跟隨扣減</span>
+                    <div class="share-nums"><s>10</s><svg class="icon" aria-hidden="true"><use href="#ic-arrow"/></svg><strong>8</strong></div>
+                  </div>
+                </div>
+                <div class="mock-foot"><span class="dot-ok" aria-hidden="true"></span>0.6 秒全線對齊・斷網 48 小時自動補扣・安全庫存低於 8 件即提醒</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 功能 2 -->
+        <article class="feature-panel" id="fpanel-2" role="tabpanel" aria-labelledby="ftab-2" hidden data-reveal>
+          <div class="feature-copy">
+            <span class="feature-chip chip-blue"><svg class="icon" aria-hidden="true"><use href="#ic-search"/></svg>核心功能 02</span>
+            <h3>跨店合併庫存・智能核對</h3>
+            <p>匯出跨舖合併庫存表，發現分舖數量前後不一致？看板會自動只讀核查買家結賬鎖單數（<code>inProcessQty</code>），一眼分清「真庫存異常」同「買家付款鎖單中」，唔使再逐間舖白費時間排查。</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>只讀核查買家結賬鎖單，唔改動平台任何數據</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>合併表、平台數量與鎖單數並排顯示，差值有跡可循</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>真異常即時標示，建議補貨或人手覆核</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>告別憑感覺估庫存，核數時間大幅縮短</li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mock">
+              <div class="mock-bar">
+                <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mock-title">跨店合併庫存・差異核查</span>
+                <span class="mock-tag">示範數據</span>
+              </div>
+              <div class="mock-body">
+                <div class="table-wrap">
+                  <table class="mock-table">
+                    <thead>
+                      <tr><th>母碼</th><th>分舖</th><th class="num">合併表</th><th class="num">平台</th><th class="num">差值</th><th>核查結果</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>SKU-1042-A</td><td>示範店 1</td><td class="num">8</td><td class="num">8</td><td class="num">0</td><td><span class="chip chip-green">一致</span></td></tr>
+                      <tr><td>SKU-2081-B</td><td>示範店 2</td><td class="num">6</td><td class="num">4</td><td class="num">-2</td><td><span class="chip chip-blue">買家鎖單中 inProcessQty 2</span></td></tr>
+                      <tr class="row-warn"><td>SKU-3190-C</td><td>示範店 3</td><td class="num">3</td><td class="num">1</td><td class="num">-2</td><td><span class="chip chip-amber">真庫存異常・建議補貨</span></td></tr>
+                      <tr><td>SKU-4277-D</td><td>示範店 4</td><td class="num">12</td><td class="num">12</td><td class="num">0</td><td><span class="chip chip-green">一致</span></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="legend-row">
+                  <span><i class="lg lg-green" aria-hidden="true"></i>一致</span>
+                  <span><i class="lg lg-blue" aria-hidden="true"></i>買家付款鎖單中（非異常）</span>
+                  <span><i class="lg lg-amber" aria-hidden="true"></i>真庫存異常・需跟進</span>
+                </div>
+                <div class="mock-foot"><span class="dot-ok" aria-hidden="true"></span>只讀核查 inProcessQty・唔會改動平台庫存</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 功能 3 -->
+        <article class="feature-panel" id="fpanel-3" role="tabpanel" aria-labelledby="ftab-3" hidden data-reveal>
+          <div class="feature-copy">
+            <span class="feature-chip chip-amber"><svg class="icon" aria-hidden="true"><use href="#ic-truck"/></svg>核心功能 03</span>
+            <h3>跨零點運單真值分離 &amp; 催辦提醒</h3>
+            <p>半夜零點一過，昨日未發嘅單同今日新單好容易撈亂。看板嚴格區分「昨日滯留待發運單」同「今日新增訂單」，杜絕跨夜漏打單或重複統計，仲會就超時入倉作預警。</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>昨日滯留與今日新增分欄顯示，筆筆清晰</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>真值門檻鎖定今日新增總數，平台列表波動都唔會亂</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>超時入倉預警，臨近期限即時提醒跟進</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>減少漏發貨同遲入倉風險，唔使晚晚心掛掛</li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mock">
+              <div class="mock-bar">
+                <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mock-title">運單真值門禁・跨零點分離</span>
+                <span class="mock-tag">示範數據</span>
+              </div>
+              <div class="mock-body">
+                <div class="waybill-cols">
+                  <div class="waybill-col waybill-col-stale">
+                    <div class="waybill-col-head">
+                      <span>昨日滯留・待發運單</span>
+                      <strong>3 <small>單</small></strong>
+                    </div>
+                    <ul class="wb-list">
+                      <li><span class="wb-no">83•••••</span><span>示範店 2</span><span class="chip chip-amber"><svg class="icon" aria-hidden="true"><use href="#ic-clock"/></svg>超時入倉預警</span></li>
+                      <li><span class="wb-no">83•••••</span><span>示範店 3</span><span class="chip chip-slate">待跟進</span></li>
+                      <li><span class="wb-no">83•••••</span><span>示範店 4</span><span class="chip chip-slate">待跟進</span></li>
+                    </ul>
+                  </div>
+                  <div class="waybill-col waybill-col-today">
+                    <div class="waybill-col-head">
+                      <span>今日新增・待發貨</span>
+                      <strong>12 <small>單</small></strong>
+                    </div>
+                    <ul class="wb-list">
+                      <li><span class="wb-no">83•••••</span><span>示範店 1</span><span class="chip chip-green">今日 10:24</span></li>
+                      <li><span class="wb-no">83•••••</span><span>示範店 2</span><span class="chip chip-green">今日 10:31</span></li>
+                      <li><span class="wb-no">83•••••</span><span>示範店 3</span><span class="chip chip-green">今日 10:47</span></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mock-foot"><span class="dot-ok" aria-hidden="true"></span>真值門檻鎖定今日新增總數・列表瞬間波動唔影響統計・不漏單不重複</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 功能 4 -->
+        <article class="feature-panel" id="fpanel-4" role="tabpanel" aria-labelledby="ftab-4" hidden data-reveal>
+          <div class="feature-copy">
+            <span class="feature-chip chip-jade"><svg class="icon" aria-hidden="true"><use href="#ic-chart"/></svg>核心功能 04</span>
+            <h3>30 列訂單自動計扣佣・實收淨利</h3>
+            <p>唔使再靠 VLOOKUP 左拼右拼。導入採購成本後，看板自動扣減平台佣金、結算匯率、頭程、香港倉租同運費，每張單真實毛利一目了然；仲有無黑框後台終端同到期優雅只讀保護。</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>30 列訂單總表與月報表，當日新單即時入表</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>平台佣金、匯率、頭程、香港倉租、運費自動扣減</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>無黑框後台終端：同步日誌、健康狀態一目了然</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>到期優雅只讀：期滿絕不鎖死歷史賬表，資料完整保留</li>
+            </ul>
+          </div>
+          <div class="feature-visual">
+            <div class="mock">
+              <div class="mock-bar">
+                <span class="mock-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="mock-title">訂單明細總表・真實淨利核算</span>
+                <span class="mock-tag">示範數據</span>
+              </div>
+              <div class="mock-body">
+                <div class="table-wrap">
+                  <table class="mock-table mock-table-profit">
+                    <thead>
+                      <tr><th>店舖</th><th>SKU</th><th>運單</th><th class="num">訂單金額</th><th class="num">平台佣金</th><th class="num">採購成本</th><th class="num">頭程／倉租</th><th class="num">淨利</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>示範店 1</td><td>SKU-1042-A</td><td>83•••••</td><td class="num">HK$328.00</td><td class="num neg">-HK$82.00</td><td class="num">¥141.13</td><td class="num">HK$20.60</td><td class="num pos">+HK$48.60</td></tr>
+                      <tr><td>示範店 2</td><td>SKU-2081-B</td><td>83•••••</td><td class="num">HK$412.50</td><td class="num neg">-HK$103.13</td><td class="num">¥169.46</td><td class="num">HK$23.20</td><td class="num pos">+HK$72.15</td></tr>
+                      <tr><td>示範店 3</td><td>SKU-3190-C</td><td>83•••••</td><td class="num">HK$268.90</td><td class="num neg">-HK$67.23</td><td class="num">¥114.23</td><td class="num">HK$18.80</td><td class="num pos">+HK$39.40</td></tr>
+                      <tr><td>示範店 4</td><td>SKU-4277-D</td><td>83•••••</td><td class="num">HK$596.00</td><td class="num neg">-HK$149.00</td><td class="num">¥237.44</td><td class="num">HK$28.70</td><td class="num pos">+HK$91.05</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="profit-badges">
+                  <span class="chip chip-green">共 30 列全欄位</span>
+                  <span class="chip chip-slate"><svg class="icon" aria-hidden="true"><use href="#ic-monitor"/></svg>無黑框後台終端</span>
+                  <span class="chip chip-blue"><svg class="icon" aria-hidden="true"><use href="#ic-lock"/></svg>到期優雅只讀・不鎖死賬表</span>
+                </div>
+                <div class="mock-foot"><span class="dot-ok" aria-hidden="true"></span>取消單真實損益不漏算・每月報表一鍵匯出</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 實機示範 + 7 日試用 ============ -->
+    <section class="section demo" id="demo">
+      <div class="container demo-grid">
+        <div class="demo-media" data-reveal>
+          <div class="section-head section-head-left">
+            <p class="kicker">68 秒實機示範</p>
+            <h2>睇片先，啱用先試。</h2>
+          </div>
+          <div class="video-frame">
+            <video id="demo-video" controls playsinline preload="none" poster="assets/demo-poster.jpg" width="1280" height="720">
+              <source src="assets/demo-preview.mp4" type="video/mp4">
+              你的瀏覽器不支援影片播放，請<a href="assets/demo-preview.mp4" download>按此下載示範影片</a>。
+            </video>
+          </div>
+          <p class="video-caption">68 秒實機示範影片：示範店舖、SKU、運單同成本數據已全程打碼脫敏，畫面僅供功能示意。</p>
+        </div>
+
+        <div class="trial-card" id="whatsapp-trial" data-reveal>
+          <div class="trial-head">
+            <span class="trial-price"><small>HK$</small>0</span>
+            <div>
+              <h2>7 日全功能實機試用</h2>
+              <p>支援 ≤ 3 間分舖・免綁信用卡・無需預先付款</p>
+            </div>
+          </div>
+          <ol class="trial-steps">
+            <li>
+              <span class="step-no">1</span>
+              <div><strong>下載免安裝綠色版</strong><p>解壓即用，Windows 10 / 11 雙擊打開，內置首裝向導。</p></div>
+            </li>
+            <li>
+              <span class="step-no">2</span>
+              <div><strong>複製本機機器碼</strong><p>軟件自動產生專屬機器碼（格式：HKTV-XXXX-XXXX-XXXX-XXXX）。</p></div>
+            </li>
+            <li>
+              <span class="step-no">3</span>
+              <div><strong>WhatsApp 傳送・即時簽發試用卡</strong><p>專人核對後簽發 7 日全功能試用卡，匯入即可實測，唔使等。</p></div>
+            </li>
+          </ol>
+          <div class="trial-actions">
+            <a class="btn btn-wa btn-lg btn-block" href="#whatsapp-trial" data-whatsapp data-wa-text="你好，我想申請「HKTV 多店智控看板」7日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span>WhatsApp 免費領取 7 日試用</span>
+            </a>
+            <a class="btn btn-outline btn-block" href="#whatsapp-trial" data-trial-url>
+              <svg class="icon" aria-hidden="true"><use href="#ic-download"/></svg>
+              <span>取得試用安裝包</span>
+            </a>
+          </div>
+          <p class="trial-note"><svg class="icon" aria-hidden="true"><use href="#ic-shield"/></svg>試用期滿自動轉「優雅只讀」，唔會鎖死或刪除你嘅帳表數據。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 本地獨立運行 ============ -->
+    <section class="section local" aria-labelledby="local-title">
+      <div class="container">
+        <div class="section-head section-head-dark" data-reveal>
+          <p class="kicker kicker-dark">100% 本地 Windows 獨立運行</p>
+          <h2 id="local-title">你嘅底價、客單同賬表，<br class="br-desk">只留喺你自己部電腦。</h2>
+          <p class="lead">唔使將生意數據交畀第三方雲端。看板直接喺你部 Windows 電腦跑，經本地寬頻連平台，零共用伺服器 IP 關聯風險。</p>
+        </div>
+        <div class="local-grid">
+          <article class="local-card" data-reveal>
+            <span class="local-icon"><svg class="icon" aria-hidden="true"><use href="#ic-monitor"/></svg></span>
+            <h3>本地獨立寬頻・零關聯風險</h3>
+            <p>每間商戶喺自己電腦獨立運行，唔經共用雲端伺服器 IP，減低多帳號被平台關聯嘅風險。</p>
+          </article>
+          <article class="local-card" data-reveal>
+            <span class="local-icon"><svg class="icon" aria-hidden="true"><use href="#ic-shield"/></svg></span>
+            <h3>進貨底價與客單留存本機硬碟</h3>
+            <p>採購成本、利潤設定、訂單與庫存報表全部儲存喺本機硬碟，唔上傳雲端，亦唔會外洩。</p>
+          </article>
+          <article class="local-card" data-reveal>
+            <span class="local-icon"><svg class="icon" aria-hidden="true"><use href="#ic-lock"/></svg></span>
+            <h3>離線授權・到期優雅只讀</h3>
+            <p>採用 Ed25519 離線簽名授權，唔使長期連網驗證；授權期滿轉只讀模式，歷史賬表完整保留、絕不鎖死。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 對比表 ============ -->
+    <section class="section compare" id="compare">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">點解揀本地看板</p>
+          <h2>傳統人手切店 vs 昂貴雲端 ERP vs <span class="nowrap">本看板</span></h2>
+          <p class="lead">同一筆生意，唔同做法嘅成本同風險差好遠。以下逐項對比，一目了然。</p>
+        </div>
+
+        <div class="compare-wrap" data-reveal>
+          <div class="compare-scroll" tabindex="0" role="region" aria-label="方案對比表，可左右捲動">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">對比項目</th>
+                  <th scope="col">傳統人手開 8 個瀏覽器切店</th>
+                  <th scope="col">昂貴雲端 ERP</th>
+                  <th scope="col" class="col-us">
+                    <span class="us-badge">本地獨立運行</span>
+                    HKTV 多店智控看板
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">每月成本</th>
+                  <td>免軟件費，但每日重複人手改庫存、對表，時間成本高</td>
+                  <td>月費 HK$2,000+，功能模組或逐項加購</td>
+                  <td class="col-us"><strong>HK$298/月起</strong><br><span>年費平均 HK$223/月・買斷 HK$4,980 起</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">多舖共用現貨</th>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>逐間舖手動改，慢一步就超賣</td>
+                  <td><span class="cell-mid">視方案而定</span>，未必支援跨舖後綴母碼</td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>0.6 秒自動扣減・斷網 48 小時補扣</td>
+                </tr>
+                <tr>
+                  <th scope="row">跨店合併庫存核對</th>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>靠肉眼逐項排查，費時易錯</td>
+                  <td><span class="cell-mid">視方案而定</span></td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>自動核查 inProcessQty・分清鎖單同真異常</td>
+                </tr>
+                <tr>
+                  <th scope="row">跨零點運單統計</th>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>昨日滯留同今日新單易撈亂，漏單重複</td>
+                  <td><span class="cell-mid">視方案而定</span></td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>真值分離・超時入倉預警</td>
+                </tr>
+                <tr>
+                  <th scope="row">實收淨利核算</th>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>VLOOKUP 公式繁複，佣金匯率易漏</td>
+                  <td><span class="cell-mid">視方案而定</span>，進階報表多需加購</td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>30 列總表自動扣佣金、匯率、頭程、倉租、運費</td>
+                </tr>
+                <tr>
+                  <th scope="row">底價與客單數據</th>
+                  <td>Excel 散落幾部電腦，版本混亂</td>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>底價與客單上傳第三方雲端伺服器</td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>100% 留存本機硬碟，唔上雲</td>
+                </tr>
+                <tr>
+                  <th scope="row">IP 關聯風險</th>
+                  <td><span class="cell-mid">視乎自身網絡環境</span></td>
+                  <td><span class="cell-no"><svg class="icon" aria-hidden="true"><use href="#ic-cross"/></svg></span>多商戶共用伺服器 IP，易被關聯</td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span>本地獨立寬頻・零雲端共用 IP</td>
+                </tr>
+                <tr>
+                  <th scope="row">試用與付款</th>
+                  <td>無試用概念，靠自己慢慢摸</td>
+                  <td>多數要簽約或先綁卡，極少免綁卡試用</td>
+                  <td class="col-us"><span class="cell-yes"><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg></span><strong>7 日免費實機試用</strong>・免綁卡・滿意先付款</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="scroll-hint"><span aria-hidden="true">↔</span> 手機可左右滑動查看完整對比</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 方案收費 ============ -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker">方案收費（HKD）</p>
+          <h2>先免費試 7 日，<br class="br-desk">實測穩定滿意先付款開通。</h2>
+          <p class="lead">所有方案均包含四大核心功能、本地獨立運行、無黑框後台終端與到期優雅只讀保護。單機授權，一個授權對應一部電腦。</p>
+        </div>
+
+        <!-- 免費試用條 -->
+        <div class="trial-strip" data-reveal>
+          <div class="trial-strip-left">
+            <span class="trial-strip-price"><small>HK$</small>0</span>
+            <div>
+              <strong>7 日全功能實機試用</strong>
+              <span>支援 ≤ 3 間分舖・WhatsApp 傳送機器碼即刻簽發・免綁信用卡或預先付款</span>
+            </div>
+          </div>
+          <a class="btn btn-wa" href="#whatsapp-trial" data-whatsapp>
+            <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span>免費領取試用</span>
+          </a>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- 基礎版 -->
+          <article class="price-card" data-reveal>
+            <div class="price-card-head">
+              <h3>基礎版</h3>
+              <span class="price-fit">剛起步・細規模多舖</span>
+            </div>
+            <p class="price-limit">支援 <strong>≤ 3 間</strong> HKTVmall 分舖</p>
+            <div class="price-main">
+              <span class="price-label">月費</span>
+              <div class="price-amount"><small>HK$</small>298<span>/月</span></div>
+            </div>
+            <dl class="price-alt">
+              <div><dt>年費</dt><dd>HK$2,680<small>平均 HK$223/月</small></dd></div>
+              <div><dt>單機買斷</dt><dd>HK$4,980<small>一次過・永久授權</small></dd></div>
+            </dl>
+            <ul class="price-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>四大核心功能全開</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>本地獨立運行・數據不上雲</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>無黑框後台終端</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>到期優雅只讀・不鎖死賬表</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>年費／買斷每年免費換機重簽 2 次</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#whatsapp-trial" data-whatsapp data-wa-text="你好，我想申請「HKTV 多店智控看板」基礎版（≤ 3 間分舖）7 日免費試用，我目前營運約 ___ 間 HKTVmall 店舖。">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span>WhatsApp 申請基礎版</span>
+            </a>
+          </article>
+
+          <!-- 專業版 -->
+          <article class="price-card is-featured" data-reveal>
+            <span class="price-ribbon">多舖商戶首選</span>
+            <div class="price-card-head">
+              <h3>專業版</h3>
+              <span class="price-fit">成長期多舖團隊</span>
+            </div>
+            <p class="price-limit">支援 <strong>≤ 10 間</strong> HKTVmall 分舖</p>
+            <div class="price-main">
+              <span class="price-label">月費</span>
+              <div class="price-amount"><small>HK$</small>498<span>/月</span></div>
+            </div>
+            <dl class="price-alt">
+              <div><dt>年費</dt><dd>HK$4,580<small>平均 HK$382/月</small></dd></div>
+              <div><dt>單機買斷</dt><dd>HK$8,800<small>一次過・永久授權</small></dd></div>
+            </dl>
+            <ul class="price-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>四大核心功能全開</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>本地獨立運行・數據不上雲</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>無黑框後台終端</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>到期優雅只讀・不鎖死賬表</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>年費／買斷每年免費換機重簽 2 次</li>
+            </ul>
+            <a class="btn btn-wa btn-block" href="#whatsapp-trial" data-whatsapp data-wa-text="你好，我想申請「HKTV 多店智控看板」專業版（≤ 10 間分舖）7 日免費試用，我目前營運約 ___ 間 HKTVmall 店舖。">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span>WhatsApp 申請專業版</span>
+            </a>
+          </article>
+
+          <!-- 企業版 -->
+          <article class="price-card" data-reveal>
+            <div class="price-card-head">
+              <h3>企業版</h3>
+              <span class="price-fit">大型多舖營運</span>
+            </div>
+            <p class="price-limit"><strong>&gt; 10 間</strong>分舖 / 不限店數</p>
+            <div class="price-main">
+              <span class="price-label">專屬授權</span>
+              <div class="price-amount price-quote">度身報價</div>
+            </div>
+            <dl class="price-alt">
+              <div><dt>報價方式</dt><dd>WhatsApp 專人跟進<small>按實際分舖數量與需求度身報價</small></dd></div>
+              <div><dt>授權彈性</dt><dd>不限店數<small>可配合多電腦或團隊架構</small></dd></div>
+            </dl>
+            <ul class="price-features">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>四大核心功能全開</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>本地獨立運行・數據不上雲</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>專人協助首裝設定</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>到期優雅只讀・不鎖死賬表</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>專屬換機重簽安排</li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#whatsapp-trial" data-whatsapp data-wa-text="你好，我想查詢「HKTV 多店智控看板」企業版（> 10 間分舖／不限店數）報價，我目前營運約 ___ 間 HKTVmall 店舖。">
+              <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+              <span>WhatsApp 查詢企業版報價</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- 付款方式說明 -->
+        <div class="payment-box" data-reveal>
+          <div class="payment-icon" aria-hidden="true"><svg class="icon"><use href="#ic-shield"/></svg></div>
+          <div class="payment-copy">
+            <h3>付款方式與售後保障</h3>
+            <p class="payment-main">支援 AlipayHK / 支付寶、WeChat Pay HK / 微信支付（支援綁定香港 Visa / Mastercard 信用卡即時按匯率結算）。所有客戶均可先免費試用 7 日，於自家電腦實測穩定滿意後再付款開通正式授權。</p>
+            <ul class="payment-points">
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>換機政策：年費及單機買斷客戶每年免費支援人工換機重簽 2 次，原有賬表可一併備份移轉。</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>到期保障：授權期滿自動轉「優雅只讀」，所有歷史訂單、成本與報表完整保留，絕不鎖死。</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#ic-check"/></svg>其他渠道：亦可於 <a href="https://www.carousell.com.hk" target="_blank" rel="noopener noreferrer" data-carousell>Carousell 香港站</a> 查看商品與評價（連結可按需要更新）。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head" data-reveal>
+          <p class="kicker">常見問題 FAQ</p>
+          <h2>報名前，你可能想知</h2>
+          <p class="lead">以下解答涵蓋試用、付款、換機、數據安全與安裝。仲有其他疑問？直接 WhatsApp 問真人。</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details open>
+            <summary>7 日免費試用要收費或綁定信用卡嗎？</summary>
+            <div class="faq-answer"><p>完全免費，亦無需綁定信用卡或預先付款。試用版已開放全部功能，支援最多 3 間 HKTVmall 分舖。你只需在軟件內複製本機機器碼，透過 WhatsApp 傳送給我們，專人即時簽發專屬 7 日試用卡，匯入即可開始實測。</p></div>
+          </details>
+          <details>
+            <summary>試用期滿或授權到期後，我的訂單與帳表會被鎖死嗎？</summary>
+            <div class="faq-answer"><p>不會。授權到期後軟件會自動轉為「優雅只讀」模式：你仍然可以查閱所有歷史訂單、成本、庫存與淨利報表，資料完整保留在本機硬碟，不會被刪除或鎖死。續費開通正式授權後即可恢復自動同步與寫入功能。</p></div>
+          </details>
+          <details>
+            <summary>支援哪些付款方式？可以先試用再付款嗎？</summary>
+            <div class="faq-answer"><p>支援 AlipayHK / 支付寶、WeChat Pay HK / 微信支付（支援綁定香港 Visa / Mastercard 信用卡即時按匯率結算）。所有客戶均可先免費試用 7 日，於自家電腦實測穩定滿意後，再付款開通正式授權。</p></div>
+          </details>
+          <details>
+            <summary>換電腦或重裝 Windows 後怎麼辦？</summary>
+            <div class="faq-answer"><p>年費及單機買斷客戶每年可享 2 次免費人工換機重簽服務。只需透過 WhatsApp 聯絡我們，提供新電腦的機器碼，專人會為你重新簽發授權，原有帳表資料可一併備份移轉。</p></div>
+          </details>
+          <details>
+            <summary>我的店舖資料、進貨底價與客單數據會上傳雲端嗎？</summary>
+            <div class="faq-answer"><p>不會。看板 100% 在你自己的 Windows 電腦本機運行，經本地寬頻直接連接平台，所有訂單、成本、庫存與報表只儲存在本機硬碟，不會上傳到任何第三方雲端伺服器，亦不存在多商戶共用伺服器 IP 的關聯風險。</p></div>
+          </details>
+          <details>
+            <summary>最多可以支援幾多間 HKTVmall 分舖？</summary>
+            <div class="faq-answer"><p>基礎版支援最多 3 間分舖，專業版支援最多 10 間分舖，企業版則支援 10 間以上或不限店數（由專人度身報價）。7 日免費試用已支援最多 3 間分舖，足夠實測多舖共用現貨同步效果。</p></div>
+          </details>
+          <details>
+            <summary>什麼是 -A / -B / -C 分舖後綴？共用現貨如何避免超賣？</summary>
+            <div class="faq-answer"><p>系統會按分舖後綴（例如 SKU-1042-A、SKU-1042-B、SKU-1042-C）自動識別同一母碼商品。任何一間分舖出單，看板會在約 0.6 秒內按最小可用庫存同步扣減其餘分舖的對應庫存；即使中途斷網或電腦重啟，恢復後亦會自動回溯補扣 48 小時內的訂單，減少超賣缺貨罰款。</p></div>
+          </details>
+          <details>
+            <summary>安裝複雜嗎？需要額外購買伺服器或電腦嗎？</summary>
+            <div class="faq-answer"><p>不需要。看板是 Windows 10 / 11（64-bit）桌面軟件，採用免安裝綠色版設計，雙擊即可運行，內置首裝向導與無黑框後台終端，不需另購伺服器、不需開啟指令視窗，也不需具備 IT 背景，一般店主 10 分鐘內即可完成首次設定。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 結尾 CTA ============ -->
+    <section class="final-cta">
+      <div class="container final-cta-inner" data-reveal>
+        <div>
+          <p class="kicker kicker-dark">今日就可以開始</p>
+          <h2>啱唔啱用，喺自己部電腦試 7 日先講。</h2>
+          <p>免綁卡、免預先付款，WhatsApp 傳送機器碼即簽發全功能試用卡。實測穩定滿意先開通正式授權。</p>
+        </div>
+        <div class="final-cta-actions">
+          <a class="btn btn-wa btn-lg" href="#whatsapp-trial" data-whatsapp>
+            <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+            <span>WhatsApp 免費領取 7 日試用</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#pricing">查看方案收費</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top" aria-label="返回頁頂">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="15" fill="#0B1B33"/><rect x="13" y="14" width="16" height="16" rx="4" fill="#34D399"/><rect x="35" y="14" width="16" height="16" rx="4" fill="#E8F1FB" opacity=".9"/><rect x="13" y="36" width="16" height="14" rx="4" fill="#E8F1FB" opacity=".55"/><path d="M36 46.5l4.6 4.6L50.5 41" fill="none" stroke="#34D399" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand-text"><strong>HKTV 多店智控看板</strong><small>香港商戶專用・本地桌面版</small></span>
+        </a>
+        <p>專為香港 HKTVmall 多舖商戶而設嘅本地 Windows 管理看板：共用現貨同步、合併庫存核對、跨零點運單真值分離、30 列淨利核算。</p>
+      </div>
+      <nav class="footer-nav" aria-label="頁尾導覽">
+        <h3>快速連結</h3>
+        <a href="#features">四大核心功能</a>
+        <a href="#demo">68 秒實機示範</a>
+        <a href="#compare">方案對比</a>
+        <a href="#pricing">方案收費</a>
+        <a href="#faq">常見問題</a>
+      </nav>
+      <div class="footer-contact">
+        <h3>聯絡我們</h3>
+        <a class="footer-wa" href="#whatsapp-trial" data-whatsapp><svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>WhatsApp 免費諮詢／領取試用</a>
+        <a href="https://www.carousell.com.hk" target="_blank" rel="noopener noreferrer" data-carousell>Carousell 香港站商品頁</a>
+        <a href="#whatsapp-trial">7 日免費試用流程</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-legal">HKTVmall 為香港電視網絡有限公司之商標。本產品為第三方獨立營運工具，與 HKTVmall 官方並無任何隸屬、授權或合作關係。頁面內所有店舖、SKU、運單與金額均為虛構示範數據。</p>
+      <p class="footer-copy">© 2026 HKTV 多店智控看板 · 香港本地獨立軟件</p>
+    </div>
+  </footer>
+
+  <!-- 桌面右下角 WhatsApp 懸浮膠囊 -->
+  <a class="wa-float" href="#whatsapp-trial" data-whatsapp aria-label="WhatsApp 免費諮詢，領取 7 日試用">
+    <span class="wa-float-pulse" aria-hidden="true"></span>
+    <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+    <span class="wa-float-text"><strong>免費諮詢</strong><small>WhatsApp 即回</small></span>
+  </a>
+
+  <!-- 流動裝置底部吸底轉化欄 -->
+  <div class="mobile-bar" role="navigation" aria-label="流動版快速行動">
+    <a class="mobile-bar-secondary" href="#pricing">方案收費</a>
+    <a class="btn btn-wa mobile-bar-primary" href="#whatsapp-trial" data-whatsapp>
+      <svg class="icon" aria-hidden="true"><use href="#ic-wa"/></svg>
+      <span>免費領取 7 日試用</span>
+    </a>
+  </div>
+
+  <!-- WhatsApp 未設定號碼時嘅優雅提示框 -->
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+    <button class="dialog-close" type="button" id="dialog-close" aria-label="關閉提示框">
+      <svg class="icon" aria-hidden="true"><use href="#ic-close"/></svg>
+    </button>
+    <div class="dialog-icon" aria-hidden="true">
+      <svg class="icon"><use href="#ic-wa"/></svg>
+    </div>
+    <h3 id="contact-dialog-title">WhatsApp 專線設定中</h3>
+    <p class="dialog-lead">我哋嘅 WhatsApp 號碼仲喺度設定中。你可以先複製以下聯絡方式，或稍後再撳一次 WhatsApp 按鈕。</p>
+    <div class="dialog-options">
+      <button class="copy-row" type="button" data-copy-field="email">
+        <span class="copy-meta"><small>電郵</small><strong id="dialog-email">support@example.com</strong></span>
+        <span class="copy-action"><svg class="icon" aria-hidden="true"><use href="#ic-copy"/></svg>複製</span>
+      </button>
+      <button class="copy-row" type="button" data-copy-field="wechat">
+        <span class="copy-meta"><small>微信號</small><strong id="dialog-wechat">HKTV_Support</strong></span>
+        <span class="copy-action"><svg class="icon" aria-hidden="true"><use href="#ic-copy"/></svg>複製</span>
+      </button>
+    </div>
+    <div class="dialog-owner-tip">
+      <strong>站長提示</strong>
+      <p>請打開 <code>site-config.js</code>，將 <code>whatsappNumber</code> 改為真實 WhatsApp 號碼（香港 <code>852…</code> 或內地 <code>86…</code>）。儲存後重新上載，所有 WhatsApp 按鈕會直接開啟 wa.me 對話，呢個提示框亦會自動停用。</p>
+    </div>
+    <button class="btn btn-outline btn-block" type="button" id="dialog-dismiss">明白，稍後再試</button>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
