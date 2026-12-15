@@ -15,7 +15,7 @@
  * 2. whatsappPrefillText：點擊 WhatsApp 後自動填入嘅預設訊息（可按需要修改）。
  * 3. carousellUrl：Carousell 香港站商品頁連結（上架後貼返呢度）。
  * 4. trialDownloadUrl：領取試用按鈕連結。預設 "#whatsapp-trial" 會跳到頁內
- *    「7 日免費試用」步驟區；如日後有安裝包直連網址，直接改成 https://... 即可。
+ *    「3 日免費試用」步驟區；如日後有安裝包直連網址，直接改成 https://... 即可。
  *
  * ── 以下為選填項目 ──
  * 5. siteUrl：官網正式網址（上線後改為真實網域，用於 canonical / Open Graph）。
@@ -25,7 +25,7 @@
  * ========================================================================== */
 window.HKTV_SITE_CONFIG = {
   whatsappNumber: "8619303027606",
-  whatsappPrefillText: "你好，我想申請「HKTV 多店智控看板」7日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。",
+  whatsappPrefillText: "你好，我想申請「HKTV 多店智控看板」3日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。",
   carousellUrl: "https://www.carousell.com.hk",
   trialDownloadUrl: "#whatsapp-trial",
 

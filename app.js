@@ -11,7 +11,7 @@
 
   var DEFAULTS = {
     whatsappNumber: '85200000000',
-    whatsappPrefillText: '你好，我想申請「HKTV 多店智控看板」7日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。',
+    whatsappPrefillText: '你好，我想申請「HKTV 多店智控看板」3日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。',
     carousellUrl: 'https://www.carousell.com.hk',
     trialDownloadUrl: '#whatsapp-trial',
     siteUrl: 'https://abletofight.github.io/hktv-dashboard/',
@@ -178,7 +178,7 @@
           waBtn.classList.add('is-attention');
           setTimeout(function () { waBtn.classList.remove('is-attention'); }, 1500);
         }
-        showToast('試用安裝包由 WhatsApp 專人即時發送，請撳「WhatsApp 免費領取 7 日試用」');
+        showToast('試用安裝包由 WhatsApp 專人即時發送，請撳「WhatsApp 免費領取 3 日試用」');
       });
     } else if (/^https?:\/\//i.test(url)) {
       link.setAttribute('href', url);
