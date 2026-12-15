@@ -14,8 +14,8 @@
  *
  * 2. whatsappPrefillText：點擊 WhatsApp 後自動填入嘅預設訊息（可按需要修改）。
  * 3. threadsUrl：官方 Threads 專頁連結（頁尾、付款保障區即時同步）。
- * 4. youtubeUrl：YouTube 實機演示連結；預設 "#demo" 指向頁內 68 秒示範影片，
- *    日後上載 YouTube 後改為真實 https://youtu.be/... 即可全站同步。
+ * 4. youtubeUrl：YouTube 實機演示連結（官方 1080p60 正片 https://youtu.be/m-J7GtITvAU），
+ *    全站 YouTube 入口即時同步；頁內同時保留原生自託管 <video> 免翻牆秒播。
  * 5. trialDownloadUrl：領取試用按鈕連結。預設 "#whatsapp-trial" 會跳到頁內
  *    「3 日免費試用」步驟區；如日後有安裝包直連網址，直接改成 https://... 即可。
  *
@@ -29,7 +29,7 @@ window.HKTV_SITE_CONFIG = {
   whatsappNumber: "8619303027606",
   whatsappPrefillText: "你好，我想申請「HKTV 多店智控看板」3日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。",
   threadsUrl: "https://www.threads.com/@able_to_fight",
-  youtubeUrl: "#demo",
+  youtubeUrl: "https://youtu.be/m-J7GtITvAU",
   trialDownloadUrl: "#whatsapp-trial",
 
   // ── 以下為選填項目 ──

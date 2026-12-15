@@ -13,7 +13,7 @@
     whatsappNumber: '85200000000',
     whatsappPrefillText: '你好，我想申請「HKTV 多店智控看板」3日免費實機試用，我目前營運約 ___ 間 HKTVmall 店舖。',
     threadsUrl: 'https://www.threads.com/@able_to_fight',
-    youtubeUrl: '#demo',
+    youtubeUrl: 'https://youtu.be/m-J7GtITvAU',
     trialDownloadUrl: '#whatsapp-trial',
     siteUrl: 'https://abletofight.github.io/hktv-dashboard/',
     contactEmail: 'support@example.com',
